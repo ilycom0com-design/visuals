@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "visuals",
+  "version": "${version}",
+  "name": "Visuals",
+  "description": "Настройка положения рук, цвета неба и ESP на видимых целях. Меню: Right Shift.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.visuals.VisualsClient"] },
+  "mixins": ["visuals.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.11.0",
+    "fabric": "*",
+    "minecraft": "1.16.x"
+  }
+}
